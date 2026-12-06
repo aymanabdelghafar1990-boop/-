@@ -1,0 +1,12 @@
+{
+  "appId": "com.hisnmuslim.app",
+  "appName": "حصن المسلم",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "allowNavigation": [
+      "hisnmuslim.com",
+      "*.hisnmuslim.com"
+    ]
+  }
+}
