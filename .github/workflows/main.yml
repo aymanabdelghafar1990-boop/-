@@ -33,6 +33,7 @@ jobs:
         run: |
           npx cap add android
           npx cap sync android
+          grep -q 'usesCleartextTraffic' android/app/src/main/AndroidManifest.xml || sed -i 's/<application/<application android:usesCleartextTraffic="true"/' android/app/src/main/AndroidManifest.xml
 
       - name: Build Debug APK
         working-directory: android
