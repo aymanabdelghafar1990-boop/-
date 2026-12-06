@@ -8,5 +8,8 @@
       "hisnmuslim.com",
       "*.hisnmuslim.com"
     ]
+  },
+  "android": {
+    "allowMixedContent": true
   }
 }
